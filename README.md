@@ -1,5 +1,9 @@
 # Śpiewnik Arka 🎵
 
+[![Najnowsza wersja](https://img.shields.io/github/v/release/areks11/spiewnik-arka-app?label=wersja&color=blue)](https://github.com/areks11/spiewnik-arka-app/releases/latest)
+[![Pobrań łącznie](https://img.shields.io/github/downloads/areks11/spiewnik-arka-app/total?label=pobra%C5%84%20%C5%82%C4%85cznie&color=green)](https://github.com/areks11/spiewnik-arka-app/releases)
+[![Pobrań najnowszej](https://img.shields.io/github/downloads/areks11/spiewnik-arka-app/latest/total?label=pobra%C5%84%20najnowszej&color=brightgreen)](https://github.com/areks11/spiewnik-arka-app/releases/latest)
+
 Aplikacja Android dla organistów, schol i chórów kościelnych.
 
 **Najnowsza wersja:** zobacz [Releases](https://github.com/areks11/spiewnik-arka-app/releases/latest) i pobierz plik `.apk`.

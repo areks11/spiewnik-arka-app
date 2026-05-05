@@ -1,6 +1,6 @@
 {
-  "version": "2.1.3",
-  "versionCode": 5,
-  "releaseNotes": "• Licznik pobrań aplikacji w ekranie Info\n• Badges z liczbą pobrań i wersją na stronie repo (GitHub)\n• Drobne poprawki tekstów",
-  "apkUrl": "https://github.com/areks11/spiewnik-arka-app/releases/download/v2.1.3/Spiewnik-Arka-v2.1.3.apk"
+  "version": "2.1.4",
+  "versionCode": 6,
+  "releaseNotes": "- Nowy ekran 'Co nowego' pokazuje się raz po aktualizacji\n- Statystyki w ekranie Info: liczba pieśni i psalmów w cache\n- Drobne ulepszenia interfejsu",
+  "apkUrl": "https://github.com/areks11/spiewnik-arka-app/releases/download/v2.1.4/Spiewnik-Arka-v2.1.4.apk"
 }

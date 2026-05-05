@@ -1,0 +1,6 @@
+{
+  "version": "2.1.2",
+  "versionCode": 4,
+  "releaseNotes": "• Dystrybucja przeniesiona na publiczne repo (auto-update naprawiony)\n• Sekcja 'Zgłoszenia i sugestie' w ekranie Info (z v2.1.1)\n• Lepsze formatowanie psalmów + auto-scroll OCR (z v2.1.0)",
+  "apkUrl": "https://github.com/areks11/spiewnik-arka-app/releases/download/v2.1.2/Spiewnik-Arka-v2.1.2.apk"
+}
